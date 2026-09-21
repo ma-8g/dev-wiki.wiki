@@ -13,6 +13,7 @@ $HOMEディレクトリの .gitconfig ファイルに以下を追加する。
   co = checkout
   ci = commit
   st = status
+  sw = switch
   br = branch
   hist = log --pretty=format:'%h %ad | %s%d [%an]' --graph --date=short
   type = cat-file -t
