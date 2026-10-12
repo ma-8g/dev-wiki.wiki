@@ -2,3 +2,4 @@
 * [[Gitコマンド]]
 * [[要件定義]]
 * [[JavaScript]]
+* [[TypeScript]]
